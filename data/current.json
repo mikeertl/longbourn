@@ -497,10 +497,15 @@
         "2026-11-20T10:30",
         "2026-11-20T11:45",
         "2026-11-27T10:30",
-        "2026-11-27T11:45"
+        "2026-11-27T11:45",
+        "2026-12-04T10:30",
+        "2026-12-11T10:30",
+        "2026-12-11T11:45",
+        "2026-12-18T10:30",
+        "2026-12-18T11:45"
       ],
       "yellow": [],
-      "updatedAt": "2026-10-25T15:30:11.237Z"
+      "updatedAt": "2026-11-29T17:23:28.029Z"
     },
     "chris-danzinger": {
       "green": [
@@ -977,11 +982,6 @@
   "changes": [
     {
       "type": "allocation-add",
-      "text": "Added David Taylor to 2026-10-02T10:30",
-      "at": "2026-09-27T16:19:53.945Z"
-    },
-    {
-      "type": "allocation-add",
       "text": "Added David Taylor to 2026-10-16T10:30",
       "at": "2026-09-27T16:20:40.617Z"
     },
@@ -1274,9 +1274,14 @@
       "type": "allocate",
       "text": "Automatic allocation",
       "at": "2026-11-27T07:18:33.341Z"
+    },
+    {
+      "type": "availability",
+      "text": "Saved availability for Chris Dalley",
+      "at": "2026-11-29T17:23:28.029Z"
     }
   ],
-  "updatedAt": "2026-11-27T07:18:33.744Z",
-  "updatedBy": "mike-ertl",
+  "updatedAt": "2026-11-29T17:23:28.029Z",
+  "updatedBy": "chris-dalley",
   "manualEditedAt": "2026-11-26T09:31:25.809Z"
 }
