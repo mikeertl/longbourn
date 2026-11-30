@@ -686,12 +686,14 @@
     "2026-12-11T10:30": {
       "players": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "chris-danzinger"
       ],
       "yellowCandidates": [],
       "confirmed": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "chris-danzinger"
       ]
     },
     "2026-12-11T11:45": {
@@ -982,11 +984,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added David Taylor to 2026-10-23T10:30",
-      "at": "2026-09-27T16:20:52.873Z"
-    },
     {
       "type": "allocation-remove",
       "text": "Removed David Taylor from 2026-10-23T10:30",
@@ -1281,9 +1278,14 @@
       "type": "allocation-add",
       "text": "Added Chris Danziger to 2026-12-04T11:45",
       "at": "2026-11-30T15:13:53.189Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Danziger to 2026-12-11T10:30",
+      "at": "2026-11-30T19:25:50.234Z"
     }
   ],
-  "updatedAt": "2026-11-30T15:13:53.189Z",
+  "updatedAt": "2026-11-30T19:25:50.234Z",
   "updatedBy": "chris-danzinger",
-  "manualEditedAt": "2026-11-30T15:13:53.164Z"
+  "manualEditedAt": "2026-11-30T19:25:50.219Z"
 }
