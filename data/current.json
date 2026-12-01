@@ -394,13 +394,15 @@
       "players": [
         "rachel",
         "jo-tr",
-        "anthea"
+        "anthea",
+        "chris-dalley"
       ],
       "yellowCandidates": [],
       "confirmed": [
         "rachel",
         "jo-tr",
-        "anthea"
+        "anthea",
+        "chris-dalley"
       ]
     },
     "2026-12-04T11:45": {
@@ -585,11 +587,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Anthea to 2026-10-30T10:30",
-      "at": "2026-09-27T17:52:12.207Z"
-    },
     {
       "type": "allocation-remove",
       "text": "Removed Mike Ertl from 2026-10-02T11:45",
@@ -884,9 +881,14 @@
       "type": "allocation-add",
       "text": "Added Chris Dalley to 2026-12-04T11:45",
       "at": "2026-12-01T20:28:01.561Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Dalley to 2026-12-04T10:30",
+      "at": "2026-12-01T20:28:58.188Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:28:01.561Z",
+  "updatedAt": "2026-12-01T20:28:58.188Z",
   "updatedBy": "chris-dalley",
-  "manualEditedAt": "2026-12-01T20:28:01.561Z"
+  "manualEditedAt": "2026-12-01T20:28:58.188Z"
 }
