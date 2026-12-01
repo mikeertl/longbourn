@@ -426,13 +426,15 @@
       "players": [
         "david-taylor",
         "jo-tr",
-        "chris-danzinger"
+        "chris-danzinger",
+        "chris-dalley"
       ],
       "yellowCandidates": [],
       "confirmed": [
         "david-taylor",
         "jo-tr",
-        "chris-danzinger"
+        "chris-danzinger",
+        "chris-dalley"
       ]
     },
     "2026-12-11T11:45": {
@@ -587,11 +589,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-remove",
-      "text": "Removed Mike Ertl from 2026-10-02T11:45",
-      "at": "2026-09-29T17:24:04.536Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Chris Danziger to 2026-10-23T11:45",
@@ -886,9 +883,14 @@
       "type": "allocation-add",
       "text": "Added Chris Dalley to 2026-12-04T10:30",
       "at": "2026-12-01T20:28:58.188Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Dalley to 2026-12-11T10:30",
+      "at": "2026-12-01T20:29:19.096Z"
     }
   ],
-  "updatedAt": "2026-12-01T20:28:58.188Z",
+  "updatedAt": "2026-12-01T20:29:19.096Z",
   "updatedBy": "chris-dalley",
-  "manualEditedAt": "2026-12-01T20:28:58.188Z"
+  "manualEditedAt": "2026-12-01T20:29:19.096Z"
 }
