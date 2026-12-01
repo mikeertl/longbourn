@@ -393,12 +393,14 @@
     "2026-12-04T10:30": {
       "players": [
         "rachel",
-        "jo-tr"
+        "jo-tr",
+        "anthea"
       ],
       "yellowCandidates": [],
       "confirmed": [
         "rachel",
-        "jo-tr"
+        "jo-tr",
+        "anthea"
       ]
     },
     "2026-12-04T11:45": {
@@ -581,11 +583,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Anthea to 2026-10-09T10:30",
-      "at": "2026-09-27T17:51:01.945Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Anthea to 2026-10-16T10:30",
@@ -880,9 +877,14 @@
       "type": "allocation-add",
       "text": "Added Peter Miell to 2026-12-04T11:45",
       "at": "2026-12-01T08:43:24.068Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Anthea to 2026-12-04T10:30",
+      "at": "2026-12-01T12:46:05.795Z"
     }
   ],
-  "updatedAt": "2026-12-01T08:43:24.068Z",
-  "updatedBy": "peter-miell",
-  "manualEditedAt": "2026-12-01T08:43:24.064Z"
+  "updatedAt": "2026-12-01T12:46:05.795Z",
+  "updatedBy": "phil-charles",
+  "manualEditedAt": "2026-12-01T12:46:05.795Z"
 }
