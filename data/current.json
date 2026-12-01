@@ -407,7 +407,8 @@
       "players": [
         "chris-danzinger",
         "phil-charles",
-        "peter-miell"
+        "peter-miell",
+        "chris-dalley"
       ],
       "yellowCandidates": [
         "mike-ertl"
@@ -415,7 +416,8 @@
       "confirmed": [
         "chris-danzinger",
         "phil-charles",
-        "peter-miell"
+        "peter-miell",
+        "chris-dalley"
       ]
     },
     "2026-12-11T10:30": {
@@ -583,11 +585,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Anthea to 2026-10-23T10:30",
-      "at": "2026-09-27T17:51:53.998Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Anthea to 2026-10-30T10:30",
@@ -882,9 +879,14 @@
       "type": "allocation-remove",
       "text": "Removed Mike Ertl from 2026-12-04T11:45",
       "at": "2026-12-01T16:04:52.744Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Dalley to 2026-12-04T11:45",
+      "at": "2026-12-01T20:28:01.561Z"
     }
   ],
-  "updatedAt": "2026-12-01T16:04:52.744Z",
-  "updatedBy": "mike-ertl",
-  "manualEditedAt": "2026-12-01T16:04:52.743Z"
+  "updatedAt": "2026-12-01T20:28:01.561Z",
+  "updatedBy": "chris-dalley",
+  "manualEditedAt": "2026-12-01T20:28:01.561Z"
 }
