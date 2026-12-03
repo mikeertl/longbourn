@@ -411,9 +411,7 @@
         "phil-charles",
         "peter-miell"
       ],
-      "yellowCandidates": [
-        "mike-ertl"
-      ],
+      "yellowCandidates": [],
       "confirmed": [
         "chris-danzinger",
         "phil-charles",
@@ -589,11 +587,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-remove",
-      "text": "Removed Mike Ertl from 2026-10-09T11:45",
-      "at": "2026-10-08T12:18:55.408Z"
-    },
     {
       "type": "allocation-remove",
       "text": "Removed Rachel from 2026-10-09T10:30",
@@ -888,9 +881,14 @@
       "type": "allocation-remove",
       "text": "Removed Chris Dalley from 2026-12-04T11:45",
       "at": "2026-12-02T12:36:06.683Z"
+    },
+    {
+      "type": "allocation-candidate-remove",
+      "text": "Removed pending Mike Ertl from 2026-12-04T11:45",
+      "at": "2026-12-03T18:16:11.518Z"
     }
   ],
-  "updatedAt": "2026-12-02T12:36:06.683Z",
-  "updatedBy": "chris-dalley",
-  "manualEditedAt": "2026-12-02T12:36:06.680Z"
+  "updatedAt": "2026-12-03T18:16:11.518Z",
+  "updatedBy": "mike-ertl",
+  "manualEditedAt": "2026-12-03T18:16:11.518Z"
 }
