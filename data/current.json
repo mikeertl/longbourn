@@ -435,9 +435,7 @@
     },
     "2026-12-11T11:45": {
       "players": [],
-      "yellowCandidates": [
-        "mike-ertl"
-      ],
+      "yellowCandidates": [],
       "confirmed": []
     },
     "2026-12-18T10:30": {
@@ -585,11 +583,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added David Taylor to 2026-10-09T10:30",
-      "at": "2026-10-08T13:56:47.369Z"
-    },
     {
       "type": "availability",
       "text": "Saved availability for David Taylor",
@@ -884,9 +877,14 @@
       "type": "allocation-remove",
       "text": "Removed Mike Ertl from 2026-12-11T11:45",
       "at": "2026-12-09T11:23:57.532Z"
+    },
+    {
+      "type": "allocation-candidate-remove",
+      "text": "Removed pending Mike Ertl from 2026-12-11T11:45",
+      "at": "2026-12-09T11:24:00.115Z"
     }
   ],
-  "updatedAt": "2026-12-09T11:23:57.532Z",
+  "updatedAt": "2026-12-09T11:24:00.115Z",
   "updatedBy": "mike-ertl",
-  "manualEditedAt": "2026-12-09T11:23:57.531Z"
+  "manualEditedAt": "2026-12-09T11:24:00.115Z"
 }
