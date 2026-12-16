@@ -391,10 +391,13 @@
     },
     "rachel": {
       "green": [
-        "2026-12-04T10:30"
+        "2026-12-04T10:30",
+        "2027-01-08T10:30",
+        "2027-01-15T10:30",
+        "2027-01-29T11:45"
       ],
       "yellow": [],
-      "updatedAt": "2026-11-26T10:07:09.485Z"
+      "updatedAt": "2026-12-16T16:22:56.682Z"
     }
   },
   "allocations": {
@@ -593,11 +596,6 @@
     }
   },
   "changes": [
-    {
-      "type": "availability",
-      "text": "Saved availability for Jo TR",
-      "at": "2026-10-16T20:35:44.950Z"
-    },
     {
       "type": "availability",
       "text": "Saved availability for Phil Charles",
@@ -892,9 +890,14 @@
       "type": "availability",
       "text": "Saved availability for David Taylor",
       "at": "2026-12-16T16:11:43.571Z"
+    },
+    {
+      "type": "availability",
+      "text": "Saved availability for Rachel",
+      "at": "2026-12-16T16:22:56.682Z"
     }
   ],
-  "updatedAt": "2026-12-16T16:11:43.571Z",
-  "updatedBy": "david-taylor",
+  "updatedAt": "2026-12-16T16:22:56.682Z",
+  "updatedBy": "rachel",
   "manualEditedAt": "2026-12-16T00:05:39.034Z"
 }
