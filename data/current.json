@@ -445,12 +445,14 @@
     "2026-12-18T10:30": {
       "players": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "anthea"
       ],
       "yellowCandidates": [],
       "confirmed": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "anthea"
       ]
     },
     "2026-12-18T11:45": {
@@ -587,11 +589,6 @@
     }
   },
   "changes": [
-    {
-      "type": "availability",
-      "text": "Saved availability for Mike Ertl",
-      "at": "2026-10-13T06:15:05.682Z"
-    },
     {
       "type": "availability",
       "text": "Saved availability for Rachel",
@@ -886,9 +883,14 @@
       "type": "availability",
       "text": "Saved availability for Jo TR",
       "at": "2026-12-11T12:17:02.582Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Anthea to 2026-12-18T10:30",
+      "at": "2026-12-16T00:05:39.035Z"
     }
   ],
-  "updatedAt": "2026-12-11T12:17:02.582Z",
-  "updatedBy": "jo-tr",
-  "manualEditedAt": "2026-12-09T11:24:00.115Z"
+  "updatedAt": "2026-12-16T00:05:39.035Z",
+  "updatedBy": "phil-charles",
+  "manualEditedAt": "2026-12-16T00:05:39.034Z"
 }
