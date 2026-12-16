@@ -359,10 +359,14 @@
     "david-taylor": {
       "green": [
         "2026-12-11T10:30",
-        "2026-12-18T10:30"
+        "2026-12-18T10:30",
+        "2027-01-08T10:30",
+        "2027-01-15T10:30",
+        "2027-01-22T10:30",
+        "2027-01-29T10:30"
       ],
       "yellow": [],
-      "updatedAt": "2026-11-19T21:05:20.979Z"
+      "updatedAt": "2026-12-16T16:11:43.571Z"
     },
     "chris-dalley": {
       "green": [
@@ -589,11 +593,6 @@
     }
   },
   "changes": [
-    {
-      "type": "availability",
-      "text": "Saved availability for Rachel",
-      "at": "2026-10-14T09:16:58.697Z"
-    },
     {
       "type": "availability",
       "text": "Saved availability for Jo TR",
@@ -888,9 +887,14 @@
       "type": "allocation-add",
       "text": "Added Anthea to 2026-12-18T10:30",
       "at": "2026-12-16T00:05:39.035Z"
+    },
+    {
+      "type": "availability",
+      "text": "Saved availability for David Taylor",
+      "at": "2026-12-16T16:11:43.571Z"
     }
   ],
-  "updatedAt": "2026-12-16T00:05:39.035Z",
-  "updatedBy": "phil-charles",
+  "updatedAt": "2026-12-16T16:11:43.571Z",
+  "updatedBy": "david-taylor",
   "manualEditedAt": "2026-12-16T00:05:39.034Z"
 }
