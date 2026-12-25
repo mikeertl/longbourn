@@ -272,6 +272,126 @@
       "date": "2027-01-29",
       "time": "13:00",
       "enabled": false
+    },
+    {
+      "id": "2027-02-05T08:00",
+      "date": "2027-02-05",
+      "time": "08:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-05T09:00",
+      "date": "2027-02-05",
+      "time": "09:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-05T10:30",
+      "date": "2027-02-05",
+      "time": "10:30",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-05T11:45",
+      "date": "2027-02-05",
+      "time": "11:45",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-05T13:00",
+      "date": "2027-02-05",
+      "time": "13:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-12T08:00",
+      "date": "2027-02-12",
+      "time": "08:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-12T09:00",
+      "date": "2027-02-12",
+      "time": "09:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-12T10:30",
+      "date": "2027-02-12",
+      "time": "10:30",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-12T11:45",
+      "date": "2027-02-12",
+      "time": "11:45",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-12T13:00",
+      "date": "2027-02-12",
+      "time": "13:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-19T08:00",
+      "date": "2027-02-19",
+      "time": "08:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-19T09:00",
+      "date": "2027-02-19",
+      "time": "09:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-19T10:30",
+      "date": "2027-02-19",
+      "time": "10:30",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-19T11:45",
+      "date": "2027-02-19",
+      "time": "11:45",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-19T13:00",
+      "date": "2027-02-19",
+      "time": "13:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-26T08:00",
+      "date": "2027-02-26",
+      "time": "08:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-26T09:00",
+      "date": "2027-02-26",
+      "time": "09:00",
+      "enabled": false
+    },
+    {
+      "id": "2027-02-26T10:30",
+      "date": "2027-02-26",
+      "time": "10:30",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-26T11:45",
+      "date": "2027-02-26",
+      "time": "11:45",
+      "enabled": true
+    },
+    {
+      "id": "2027-02-26T13:00",
+      "date": "2027-02-26",
+      "time": "13:00",
+      "enabled": false
     }
   ],
   "players": {
@@ -454,11 +574,6 @@
         "chris-dalley"
       ]
     },
-    "2026-12-11T11:45": {
-      "players": [],
-      "yellowCandidates": [],
-      "confirmed": []
-    },
     "2026-12-18T10:30": {
       "players": [
         "david-taylor",
@@ -487,15 +602,115 @@
         "chris-dalley"
       ]
     },
-    "2026-12-25T10:30": {
-      "players": [],
+    "2027-01-01T10:30": {
+      "players": [
+        "chris-dalley"
+      ],
       "yellowCandidates": [],
+      "confirmed": [
+        "chris-dalley"
+      ]
+    },
+    "2027-01-01T11:45": {
+      "players": [],
+      "yellowCandidates": [
+        "chris-dalley"
+      ],
       "confirmed": []
     },
-    "2026-12-25T11:45": {
-      "players": [],
+    "2027-01-08T10:30": {
+      "players": [
+        "rachel",
+        "david-taylor",
+        "jo-tr"
+      ],
+      "yellowCandidates": [
+        "chris-dalley"
+      ],
+      "confirmed": [
+        "rachel",
+        "david-taylor",
+        "jo-tr"
+      ]
+    },
+    "2027-01-08T11:45": {
+      "players": [
+        "chris-dalley"
+      ],
       "yellowCandidates": [],
-      "confirmed": []
+      "confirmed": [
+        "chris-dalley"
+      ]
+    },
+    "2027-01-15T10:30": {
+      "players": [
+        "rachel",
+        "david-taylor",
+        "jo-tr"
+      ],
+      "yellowCandidates": [
+        "chris-dalley"
+      ],
+      "confirmed": [
+        "rachel",
+        "david-taylor",
+        "jo-tr"
+      ]
+    },
+    "2027-01-15T11:45": {
+      "players": [
+        "chris-dalley"
+      ],
+      "yellowCandidates": [],
+      "confirmed": [
+        "chris-dalley"
+      ]
+    },
+    "2027-01-22T10:30": {
+      "players": [
+        "david-taylor",
+        "jo-tr"
+      ],
+      "yellowCandidates": [
+        "chris-dalley"
+      ],
+      "confirmed": [
+        "david-taylor",
+        "jo-tr"
+      ]
+    },
+    "2027-01-22T11:45": {
+      "players": [
+        "chris-dalley"
+      ],
+      "yellowCandidates": [],
+      "confirmed": [
+        "chris-dalley"
+      ]
+    },
+    "2027-01-29T10:30": {
+      "players": [
+        "david-taylor",
+        "jo-tr"
+      ],
+      "yellowCandidates": [
+        "chris-dalley"
+      ],
+      "confirmed": [
+        "david-taylor",
+        "jo-tr"
+      ]
+    },
+    "2027-01-29T11:45": {
+      "players": [
+        "rachel",
+        "chris-dalley"
+      ],
+      "yellowCandidates": [],
+      "confirmed": [
+        "rachel",
+        "chris-dalley"
+      ]
     }
   },
   "allocatedMonths": {
@@ -603,19 +818,154 @@
         "mike-ertl": "Mike Ertl",
         "david-taylor": "David Taylor"
       }
+    },
+    "2027-01": {
+      "allocatedAt": "2026-12-25T09:24:28.709Z",
+      "allocatedBy": "mike-ertl",
+      "automatic": true,
+      "completed": true,
+      "savePending": false,
+      "dueDate": "2026-12-25",
+      "catchUp": false,
+      "responses": {
+        "2027-01-01T10:30": {
+          "date": "2027-01-01",
+          "time": "10:30",
+          "green": [
+            "chris-dalley"
+          ],
+          "yellow": []
+        },
+        "2027-01-01T11:45": {
+          "date": "2027-01-01",
+          "time": "11:45",
+          "green": [
+            "chris-dalley"
+          ],
+          "yellow": []
+        },
+        "2027-01-08T10:30": {
+          "date": "2027-01-08",
+          "time": "10:30",
+          "green": [
+            "chris-dalley",
+            "david-taylor",
+            "jo-tr",
+            "rachel"
+          ],
+          "yellow": []
+        },
+        "2027-01-08T11:45": {
+          "date": "2027-01-08",
+          "time": "11:45",
+          "green": [
+            "chris-dalley"
+          ],
+          "yellow": []
+        },
+        "2027-01-15T10:30": {
+          "date": "2027-01-15",
+          "time": "10:30",
+          "green": [
+            "chris-dalley",
+            "david-taylor",
+            "jo-tr",
+            "rachel"
+          ],
+          "yellow": []
+        },
+        "2027-01-15T11:45": {
+          "date": "2027-01-15",
+          "time": "11:45",
+          "green": [
+            "chris-dalley"
+          ],
+          "yellow": []
+        },
+        "2027-01-22T10:30": {
+          "date": "2027-01-22",
+          "time": "10:30",
+          "green": [
+            "chris-dalley",
+            "david-taylor",
+            "jo-tr"
+          ],
+          "yellow": []
+        },
+        "2027-01-22T11:45": {
+          "date": "2027-01-22",
+          "time": "11:45",
+          "green": [
+            "chris-dalley"
+          ],
+          "yellow": []
+        },
+        "2027-01-29T10:30": {
+          "date": "2027-01-29",
+          "time": "10:30",
+          "green": [
+            "chris-dalley",
+            "david-taylor",
+            "jo-tr"
+          ],
+          "yellow": []
+        },
+        "2027-01-29T11:45": {
+          "date": "2027-01-29",
+          "time": "11:45",
+          "green": [
+            "chris-dalley",
+            "rachel"
+          ],
+          "yellow": []
+        }
+      },
+      "originalAllocations": {
+        "2027-01-01T10:30": [
+          "chris-dalley"
+        ],
+        "2027-01-01T11:45": [],
+        "2027-01-08T10:30": [
+          "rachel",
+          "david-taylor",
+          "jo-tr"
+        ],
+        "2027-01-08T11:45": [
+          "chris-dalley"
+        ],
+        "2027-01-15T10:30": [
+          "rachel",
+          "david-taylor",
+          "jo-tr"
+        ],
+        "2027-01-15T11:45": [
+          "chris-dalley"
+        ],
+        "2027-01-22T10:30": [
+          "david-taylor",
+          "jo-tr"
+        ],
+        "2027-01-22T11:45": [
+          "chris-dalley"
+        ],
+        "2027-01-29T10:30": [
+          "david-taylor",
+          "jo-tr"
+        ],
+        "2027-01-29T11:45": [
+          "rachel",
+          "chris-dalley"
+        ]
+      },
+      "playerNames": {
+        "chris-dalley": "Chris Dalley",
+        "david-taylor": "David Taylor",
+        "jo-tr": "Jo TR",
+        "rachel": "Rachel"
+      }
     }
   },
   "changes": [
-    {
-      "type": "availability",
-      "text": "Saved availability for Chris Dalley",
-      "at": "2026-10-25T15:30:11.242Z"
-    },
-    {
-      "type": "allocation-remove",
-      "text": "Removed Mike Ertl from 2026-10-30T11:45",
-      "at": "2026-10-25T16:57:03.781Z"
-    },
     {
       "type": "allocation-candidate-remove",
       "text": "Removed pending Mike Ertl from 2026-10-30T11:45",
@@ -905,9 +1255,19 @@
       "type": "availability",
       "text": "Saved availability for Chris Dalley",
       "at": "2026-12-20T09:56:47.757Z"
+    },
+    {
+      "type": "month-created",
+      "text": "Automatically created default slots for 2027-02",
+      "at": "2026-12-25T09:24:28.706Z"
+    },
+    {
+      "type": "allocate",
+      "text": "Automatic allocation",
+      "at": "2026-12-25T09:24:28.709Z"
     }
   ],
-  "updatedAt": "2026-12-20T09:56:47.757Z",
-  "updatedBy": "chris-dalley",
+  "updatedAt": "2026-12-25T09:24:28.769Z",
+  "updatedBy": "mike-ertl",
   "manualEditedAt": "2026-12-16T00:05:39.034Z"
 }
