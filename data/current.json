@@ -622,7 +622,8 @@
       "players": [
         "rachel",
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "phil-charles"
       ],
       "yellowCandidates": [
         "chris-dalley"
@@ -630,7 +631,8 @@
       "confirmed": [
         "rachel",
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "phil-charles"
       ]
     },
     "2027-01-08T11:45": {
@@ -967,11 +969,6 @@
   },
   "changes": [
     {
-      "type": "allocation-candidate-remove",
-      "text": "Removed pending Mike Ertl from 2026-10-30T11:45",
-      "at": "2026-10-25T16:57:07.371Z"
-    },
-    {
       "type": "allocation-add",
       "text": "Added Chris Danziger to 2026-10-30T11:45",
       "at": "2026-10-26T17:57:50.256Z"
@@ -1265,9 +1262,14 @@
       "type": "allocate",
       "text": "Automatic allocation",
       "at": "2026-12-25T09:24:28.709Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Phil Charles to 2027-01-08T10:30",
+      "at": "2026-12-27T16:31:49.290Z"
     }
   ],
-  "updatedAt": "2026-12-25T09:24:28.769Z",
-  "updatedBy": "mike-ertl",
-  "manualEditedAt": "2026-12-16T00:05:39.034Z"
+  "updatedAt": "2026-12-27T16:31:49.290Z",
+  "updatedBy": "phil-charles",
+  "manualEditedAt": "2026-12-27T16:31:49.290Z"
 }
