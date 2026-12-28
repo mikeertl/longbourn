@@ -707,12 +707,10 @@
     },
     "2027-01-29T11:45": {
       "players": [
-        "rachel",
         "chris-dalley"
       ],
       "yellowCandidates": [],
       "confirmed": [
-        "rachel",
         "chris-dalley"
       ]
     }
@@ -970,11 +968,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Michael W-M to 2026-10-30T11:45",
-      "at": "2026-10-28T12:39:52.495Z"
-    },
     {
       "type": "month-created",
       "text": "Automatically created default slots for 2026-12",
@@ -1269,9 +1262,14 @@
       "type": "allocation-add",
       "text": "Added Rachel to 2027-01-29T10:30",
       "at": "2026-12-28T13:45:31.709Z"
+    },
+    {
+      "type": "allocation-remove",
+      "text": "Removed Rachel from 2027-01-29T11:45",
+      "at": "2026-12-28T13:45:37.396Z"
     }
   ],
-  "updatedAt": "2026-12-28T13:45:31.710Z",
+  "updatedAt": "2026-12-28T13:45:37.396Z",
   "updatedBy": "rachel",
-  "manualEditedAt": "2026-12-28T13:45:31.709Z"
+  "manualEditedAt": "2026-12-28T13:45:37.396Z"
 }
