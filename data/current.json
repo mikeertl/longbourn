@@ -693,14 +693,16 @@
     "2027-01-29T10:30": {
       "players": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "rachel"
       ],
       "yellowCandidates": [
         "chris-dalley"
       ],
       "confirmed": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "rachel"
       ]
     },
     "2027-01-29T11:45": {
@@ -968,11 +970,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Chris Danziger to 2026-10-30T11:45",
-      "at": "2026-10-26T17:57:50.256Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Michael W-M to 2026-10-30T11:45",
@@ -1267,9 +1264,14 @@
       "type": "allocation-add",
       "text": "Added Phil Charles to 2027-01-08T10:30",
       "at": "2026-12-27T16:31:49.290Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Rachel to 2027-01-29T10:30",
+      "at": "2026-12-28T13:45:31.709Z"
     }
   ],
-  "updatedAt": "2026-12-27T16:31:49.290Z",
-  "updatedBy": "phil-charles",
-  "manualEditedAt": "2026-12-27T16:31:49.290Z"
+  "updatedAt": "2026-12-28T13:45:31.710Z",
+  "updatedBy": "rachel",
+  "manualEditedAt": "2026-12-28T13:45:31.709Z"
 }
