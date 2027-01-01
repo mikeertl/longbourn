@@ -466,15 +466,15 @@
       "players": [
         "david-taylor",
         "jo-tr",
-        "rachel"
-      ],
-      "yellowCandidates": [
+        "rachel",
         "chris-dalley"
       ],
+      "yellowCandidates": [],
       "confirmed": [
         "david-taylor",
         "jo-tr",
-        "rachel"
+        "rachel",
+        "chris-dalley"
       ]
     },
     "2027-01-29T11:45": {
@@ -635,11 +635,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Chris Danziger to 2026-11-27T10:30",
-      "at": "2026-10-30T16:42:56.197Z"
-    },
     {
       "type": "availability",
       "text": "Saved availability for Chris Danziger",
@@ -934,9 +929,14 @@
       "type": "allocation-remove",
       "text": "Removed Chris Dalley from 2027-01-22T11:45",
       "at": "2027-01-01T12:00:40.140Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Dalley to 2027-01-29T10:30",
+      "at": "2027-01-01T12:00:45.303Z"
     }
   ],
-  "updatedAt": "2027-01-01T12:00:40.140Z",
+  "updatedAt": "2027-01-01T12:00:45.303Z",
   "updatedBy": "chris-dalley",
-  "manualEditedAt": "2027-01-01T12:00:40.140Z"
+  "manualEditedAt": "2027-01-01T12:00:45.303Z"
 }
