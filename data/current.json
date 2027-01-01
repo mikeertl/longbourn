@@ -420,9 +420,13 @@
       ]
     },
     "2027-01-08T11:45": {
-      "players": [],
+      "players": [
+        "chris-dalley"
+      ],
       "yellowCandidates": [],
-      "confirmed": []
+      "confirmed": [
+        "chris-dalley"
+      ]
     },
     "2027-01-15T10:30": {
       "players": [
@@ -440,47 +444,61 @@
       ]
     },
     "2027-01-15T11:45": {
-      "players": [],
+      "players": [
+        "chris-dalley"
+      ],
       "yellowCandidates": [],
-      "confirmed": []
+      "confirmed": [
+        "chris-dalley"
+      ]
     },
     "2027-01-22T10:30": {
       "players": [
         "david-taylor",
         "jo-tr",
-        "chris-dalley"
+        "chris-dalley",
+        "anthea"
       ],
       "yellowCandidates": [],
       "confirmed": [
         "david-taylor",
         "jo-tr",
-        "chris-dalley"
+        "chris-dalley",
+        "anthea"
       ]
     },
     "2027-01-22T11:45": {
-      "players": [],
+      "players": [
+        "chris-dalley"
+      ],
       "yellowCandidates": [],
-      "confirmed": []
+      "confirmed": [
+        "chris-dalley"
+      ]
     },
     "2027-01-29T10:30": {
       "players": [
         "david-taylor",
         "jo-tr",
-        "rachel",
+        "rachel"
+      ],
+      "yellowCandidates": [
+        "chris-dalley"
+      ],
+      "confirmed": [
+        "david-taylor",
+        "jo-tr",
+        "rachel"
+      ]
+    },
+    "2027-01-29T11:45": {
+      "players": [
         "chris-dalley"
       ],
       "yellowCandidates": [],
       "confirmed": [
-        "david-taylor",
-        "jo-tr",
-        "rachel",
         "chris-dalley"
       ]
-    },
-    "2027-01-29T11:45": {
-      "players": [],
-      "yellowCandidates": [],
-      "confirmed": []
     }
   },
   "allocatedMonths": {
@@ -631,6 +649,31 @@
     }
   },
   "changes": [
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Danziger to 2026-11-20T10:30",
+      "at": "2026-10-30T15:14:41.735Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Danziger to 2026-11-20T11:45",
+      "at": "2026-10-30T15:14:54.141Z"
+    },
+    {
+      "type": "allocation-remove",
+      "text": "Removed Chris Danziger from 2026-11-20T11:45",
+      "at": "2026-10-30T15:15:05.980Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Danziger to 2026-11-27T10:30",
+      "at": "2026-10-30T16:42:56.197Z"
+    },
+    {
+      "type": "availability",
+      "text": "Saved availability for Chris Danziger",
+      "at": "2026-10-31T11:21:39.191Z"
+    },
     {
       "type": "allocation-remove",
       "text": "Removed Phil Charles from 2026-11-06T10:30",
@@ -902,37 +945,12 @@
       "at": "2027-01-01T11:58:19.498Z"
     },
     {
-      "type": "allocation-remove",
-      "text": "Removed Chris Dalley from 2027-01-08T11:45",
-      "at": "2027-01-01T12:00:11.815Z"
-    },
-    {
-      "type": "allocation-candidate-remove",
-      "text": "Removed pending Chris Dalley from 2027-01-08T11:45",
-      "at": "2027-01-01T12:00:21.929Z"
-    },
-    {
-      "type": "allocation-remove",
-      "text": "Removed Chris Dalley from 2027-01-15T11:45",
-      "at": "2027-01-01T12:00:30.240Z"
-    },
-    {
-      "type": "allocation-remove",
-      "text": "Removed Chris Dalley from 2027-01-22T11:45",
-      "at": "2027-01-01T12:00:40.140Z"
-    },
-    {
       "type": "allocation-add",
-      "text": "Added Chris Dalley to 2027-01-29T10:30",
-      "at": "2027-01-01T12:00:45.303Z"
-    },
-    {
-      "type": "allocation-remove",
-      "text": "Removed Chris Dalley from 2027-01-29T11:45",
-      "at": "2027-01-01T12:00:49.002Z"
+      "text": "Added Anthea to 2027-01-22T10:30",
+      "at": "2027-01-01T12:01:08.307Z"
     }
   ],
-  "updatedAt": "2027-01-01T12:00:49.002Z",
-  "updatedBy": "chris-dalley",
-  "manualEditedAt": "2027-01-01T12:00:49.001Z"
+  "updatedAt": "2027-01-01T12:01:08.307Z",
+  "updatedBy": "phil-charles",
+  "manualEditedAt": "2027-01-01T12:01:08.307Z"
 }
