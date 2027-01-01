@@ -455,14 +455,14 @@
     "2027-01-22T10:30": {
       "players": [
         "david-taylor",
-        "jo-tr"
-      ],
-      "yellowCandidates": [
+        "jo-tr",
         "chris-dalley"
       ],
+      "yellowCandidates": [],
       "confirmed": [
         "david-taylor",
-        "jo-tr"
+        "jo-tr",
+        "chris-dalley"
       ]
     },
     "2027-01-22T11:45": {
@@ -647,11 +647,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocate",
-      "text": "Automatic allocation",
-      "at": "2026-10-30T00:05:25.860Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Chris Danziger to 2026-11-06T10:30",
@@ -946,9 +941,14 @@
       "type": "allocation-add",
       "text": "Added Chris Dalley to 2027-01-15T10:30",
       "at": "2027-01-01T11:57:55.034Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Chris Dalley to 2027-01-22T10:30",
+      "at": "2027-01-01T11:58:19.498Z"
     }
   ],
-  "updatedAt": "2027-01-01T11:57:55.034Z",
+  "updatedAt": "2027-01-01T11:58:19.498Z",
   "updatedBy": "chris-dalley",
-  "manualEditedAt": "2027-01-01T11:57:55.031Z"
+  "manualEditedAt": "2027-01-01T11:58:19.498Z"
 }
