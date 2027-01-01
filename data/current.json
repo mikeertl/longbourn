@@ -478,13 +478,9 @@
       ]
     },
     "2027-01-29T11:45": {
-      "players": [
-        "chris-dalley"
-      ],
+      "players": [],
       "yellowCandidates": [],
-      "confirmed": [
-        "chris-dalley"
-      ]
+      "confirmed": []
     }
   },
   "allocatedMonths": {
@@ -635,11 +631,6 @@
     }
   },
   "changes": [
-    {
-      "type": "availability",
-      "text": "Saved availability for Chris Danziger",
-      "at": "2026-10-31T11:21:39.191Z"
-    },
     {
       "type": "allocation-remove",
       "text": "Removed Phil Charles from 2026-11-06T10:30",
@@ -934,9 +925,14 @@
       "type": "allocation-add",
       "text": "Added Chris Dalley to 2027-01-29T10:30",
       "at": "2027-01-01T12:00:45.303Z"
+    },
+    {
+      "type": "allocation-remove",
+      "text": "Removed Chris Dalley from 2027-01-29T11:45",
+      "at": "2027-01-01T12:00:49.002Z"
     }
   ],
-  "updatedAt": "2027-01-01T12:00:45.303Z",
+  "updatedAt": "2027-01-01T12:00:49.002Z",
   "updatedBy": "chris-dalley",
-  "manualEditedAt": "2027-01-01T12:00:45.303Z"
+  "manualEditedAt": "2027-01-01T12:00:49.001Z"
 }
