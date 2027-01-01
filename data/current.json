@@ -275,9 +275,6 @@
     }
   ],
   "players": {
-    "phil-charles": {
-      "name": "Phil Charles"
-    },
     "arda": {
       "name": "Arda"
     },
@@ -331,6 +328,9 @@
     },
     "mike-ertl": {
       "name": "Mike Ertl"
+    },
+    "phil-charles": {
+      "name": "Phil Charles"
     }
   },
   "availability": {
@@ -370,11 +370,6 @@
       "yellow": [],
       "updatedAt": "2026-12-20T09:56:47.752Z"
     },
-    "phil-charles": {
-      "green": [],
-      "yellow": [],
-      "updatedAt": "2026-10-25T14:39:41.895Z"
-    },
     "rachel": {
       "green": [
         "2027-01-08T10:30",
@@ -407,7 +402,7 @@
         "rachel",
         "david-taylor",
         "jo-tr",
-        "phil-charles"
+        "anthea"
       ],
       "yellowCandidates": [
         "chris-dalley"
@@ -416,7 +411,7 @@
         "rachel",
         "david-taylor",
         "jo-tr",
-        "phil-charles"
+        "anthea"
       ]
     },
     "2027-01-08T11:45": {
@@ -480,7 +475,8 @@
       "players": [
         "david-taylor",
         "jo-tr",
-        "rachel"
+        "rachel",
+        "anthea"
       ],
       "yellowCandidates": [
         "chris-dalley"
@@ -488,7 +484,8 @@
       "confirmed": [
         "david-taylor",
         "jo-tr",
-        "rachel"
+        "rachel",
+        "anthea"
       ]
     },
     "2027-01-29T11:45": {
@@ -649,21 +646,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Chris Danziger to 2026-11-20T10:30",
-      "at": "2026-10-30T15:14:41.735Z"
-    },
-    {
-      "type": "allocation-add",
-      "text": "Added Chris Danziger to 2026-11-20T11:45",
-      "at": "2026-10-30T15:14:54.141Z"
-    },
-    {
-      "type": "allocation-remove",
-      "text": "Removed Chris Danziger from 2026-11-20T11:45",
-      "at": "2026-10-30T15:15:05.980Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Chris Danziger to 2026-11-27T10:30",
@@ -948,9 +930,24 @@
       "type": "allocation-add",
       "text": "Added Anthea to 2027-01-22T10:30",
       "at": "2027-01-01T12:01:08.307Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Anthea to 2027-01-29T10:30",
+      "at": "2027-01-01T12:01:19.257Z"
+    },
+    {
+      "type": "allocation-remove",
+      "text": "Removed Phil Charles from 2027-01-08T10:30",
+      "at": "2027-01-01T12:02:05.931Z"
+    },
+    {
+      "type": "allocation-add",
+      "text": "Added Anthea to 2027-01-08T10:30",
+      "at": "2027-01-01T12:02:14.736Z"
     }
   ],
-  "updatedAt": "2027-01-01T12:01:08.307Z",
+  "updatedAt": "2027-01-01T12:02:14.736Z",
   "updatedBy": "phil-charles",
-  "manualEditedAt": "2027-01-01T12:01:08.307Z"
+  "manualEditedAt": "2027-01-01T12:02:14.736Z"
 }
