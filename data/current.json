@@ -420,13 +420,11 @@
       ]
     },
     "2027-01-08T11:45": {
-      "players": [
+      "players": [],
+      "yellowCandidates": [
         "chris-dalley"
       ],
-      "yellowCandidates": [],
-      "confirmed": [
-        "chris-dalley"
-      ]
+      "confirmed": []
     },
     "2027-01-15T10:30": {
       "players": [
@@ -647,11 +645,6 @@
     }
   },
   "changes": [
-    {
-      "type": "allocation-add",
-      "text": "Added Chris Danziger to 2026-11-06T10:30",
-      "at": "2026-10-30T15:13:59.574Z"
-    },
     {
       "type": "allocation-add",
       "text": "Added Chris Danziger to 2026-11-20T10:30",
@@ -946,9 +939,14 @@
       "type": "allocation-add",
       "text": "Added Chris Dalley to 2027-01-22T10:30",
       "at": "2027-01-01T11:58:19.498Z"
+    },
+    {
+      "type": "allocation-remove",
+      "text": "Removed Chris Dalley from 2027-01-08T11:45",
+      "at": "2027-01-01T12:00:11.815Z"
     }
   ],
-  "updatedAt": "2027-01-01T11:58:19.498Z",
+  "updatedAt": "2027-01-01T12:00:11.815Z",
   "updatedBy": "chris-dalley",
-  "manualEditedAt": "2027-01-01T11:58:19.498Z"
+  "manualEditedAt": "2027-01-01T12:00:11.815Z"
 }
